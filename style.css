@@ -1,0 +1,190 @@
+*{
+    margin: 0;
+    padding: 0;
+    box-sizing: border-box;
+    font-family: Arial, sans-serif;
+}
+
+
+/* BODY */
+
+body{
+    background-color: #f5f5f5;
+}
+
+
+/* NAVBAR */
+
+nav{
+    position: fixed;
+    top: 0;
+    width: 100%;
+
+    padding: 20px 50px;
+
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+
+    background-color: black;
+
+    transition: 0.4s;
+
+    z-index: 1000;
+}
+
+
+/* SCROLL EFFECT */
+
+nav.scrolled{
+    background-color: #007bff;
+}
+
+
+/* LOGO */
+
+.logo{
+    color: white;
+    font-size: 30px;
+    font-weight: bold;
+}
+
+
+/* NAV LINKS */
+
+.nav-links{
+    display: flex;
+    list-style: none;
+}
+
+.nav-links li{
+    margin-left: 30px;
+}
+
+
+/* LINKS */
+
+.nav-links a{
+    color: white;
+    text-decoration: none;
+    font-size: 18px;
+
+    transition: 0.3s;
+}
+
+
+/* HOVER EFFECT */
+
+.nav-links a:hover{
+    color: yellow;
+}
+
+
+/* HERO SECTION */
+
+.hero{
+    height: 100vh;
+
+    background: linear-gradient(to right,#4facfe,#00f2fe);
+
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    align-items: center;
+
+    text-align: center;
+    color: white;
+}
+
+
+.hero h1{
+    font-size: 60px;
+    margin-bottom: 20px;
+}
+
+.hero p{
+    font-size: 24px;
+    margin-bottom: 25px;
+}
+
+
+/* BUTTON */
+
+button{
+    padding: 14px 30px;
+
+    border: none;
+    border-radius: 6px;
+
+    background-color: black;
+    color: white;
+
+    font-size: 18px;
+
+    cursor: pointer;
+
+    transition: 0.3s;
+}
+
+button:hover{
+    background-color: white;
+    color: black;
+}
+
+
+/* CONTENT SECTION */
+
+.content{
+    padding: 80px 50px;
+
+    display: grid;
+
+    grid-template-columns: repeat(auto-fit,minmax(250px,1fr));
+
+    gap: 30px;
+}
+
+
+/* CARDS */
+
+.card{
+    background-color: white;
+
+    padding: 30px;
+
+    border-radius: 10px;
+
+    box-shadow: 0 5px 15px rgba(0,0,0,0.1);
+
+    transition: 0.3s;
+}
+
+.card:hover{
+    transform: translateY(-10px);
+}
+
+.card h2{
+    margin-bottom: 15px;
+}
+
+
+/* RESPONSIVE */
+
+@media(max-width:768px){
+
+    nav{
+        flex-direction: column;
+    }
+
+    .nav-links{
+        margin-top: 15px;
+    }
+
+    .hero h1{
+        font-size: 38px;
+    }
+
+    .hero p{
+        font-size: 18px;
+    }
+}
